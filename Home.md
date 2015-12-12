@@ -15,7 +15,7 @@ An app that is attached to sensors on all of the school’s doors that tells an 
 **NOTE:** Higher priority features are at the top of this list.
 
 * As a student, I can view a map of the school that shows which doors are closed and which are open.
-* As a teacher/administrator, I can view a map of the school with the door information as well as a history of when each door was opened or closed.
+* As a teacher/administrator, I can view a map of the school with the door information as well as a history of when each door was opened or closed. I can also view a graphical representation of a specific door's history.
 * As a user, I can see a list of all opened classrooms, which tells me which rooms are available for working in.
 * As a teacher, I can turn my classroom to "Not Available" if I don't want it to be used by others.
 * As a student, I can see which classrooms are being used by classes or teachers and which classes are "Available".
